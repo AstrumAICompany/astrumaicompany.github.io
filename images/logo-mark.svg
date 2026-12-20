@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Astrum AI</title>
+  <defs>
+    <linearGradient id="aurora" x1="20" y1="20" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54E4FF"/>
+      <stop offset=".55" stop-color="#548BFF"/>
+      <stop offset="1" stop-color="#A874FF"/>
+    </linearGradient>
+    <linearGradient id="flare" x1="88" y1="17" x2="105" y2="34" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD36A"/>
+      <stop offset="1" stop-color="#FF8B57"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="#101B32"/>
+  <path d="M29 91 61 31l32 60M43 65h36" fill="none" stroke="url(#aurora)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 78c-4-25 10-48 34-56 20-7 42 1 53 18" fill="none" stroke="url(#aurora)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+  <g stroke="#D9E7FF" stroke-width="2.5" stroke-linecap="round">
+    <path d="m52 60 10 7 11-12M62 67l-8 12m8-12 15 8"/>
+  </g>
+  <g fill="#101B32" stroke="url(#aurora)" stroke-width="3">
+    <circle cx="52" cy="60" r="5"/><circle cx="73" cy="55" r="5"/>
+    <circle cx="54" cy="79" r="5"/><circle cx="77" cy="75" r="5"/>
+  </g>
+  <circle cx="62" cy="67" r="6" fill="url(#aurora)"/>
+  <path d="M98 14c1.6 5.2 3.8 7.4 9 9-5.2 1.6-7.4 3.8-9 9-1.6-5.2-3.8-7.4-9-9 5.2-1.6 7.4-3.8 9-9Z" fill="url(#flare)"/>
+</svg>
